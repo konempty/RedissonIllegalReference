@@ -25,7 +25,7 @@ dependencies {
     testImplementation("org.springframework.boot:spring-boot-starter-test")
     testImplementation("org.jetbrains.kotlin:kotlin-test-junit5")
     testRuntimeOnly("org.junit.platform:junit-platform-launcher")
-    implementation("org.redisson:redisson-spring-boot-starter:3.47.0")
+    implementation("org.redisson:redisson-spring-boot-starter:3.50.0")
 }
 
 kotlin {
